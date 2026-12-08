@@ -48,7 +48,7 @@
   }
 
   // --- Состав ---
-  var roles = { asssse4kaaa: 'глава', UnfiXabllE: 'зам', Rad1ate: 'зам' };
+  var roles = { assse4kaaa: 'глава', UnfiXabllE: 'зам', Rad1ate: 'зам' };
   mount('member-list', members.map(function (nick, i) {
     var box = el('div', 'member' + (roles[nick] ? ' lead' : ''));
     box.appendChild(el('span', 'glyph', String(i + 1)));
