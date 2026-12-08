@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KULT — закрытый круг внутри сервера. Свои ритуалы, своя земля и право голоса.">
+  <title>KULT — круг избранных</title>
+  <link rel="icon" href="avatar.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#top">
+      <img class="brand-avatar" src="avatar.png" alt="Аватар сервера KULT">
+      <span class="brand-text">KULT</span>
+    </a>
+    <nav class="nav" aria-label="Навигация">
+      <a href="#about">О нас</a>
+      <a href="#structure">Структура</a>
+      <a href="#birthdays">Дни рождения</a>
+      <a href="#members">Состав</a>
+      <a href="#charter">Устав</a>
+      <a href="#channels">Каналы</a>
+      <a href="#fines">Штрафы</a>
+      <a href="#stats">Летопись</a>
+      <a href="#bot">Бот</a>
+    </nav>
+    <a class="top-join" href="https://discord.gg/DMgXYqc8Jb" target="_blank" rel="noopener">Вступить</a>
+    <button class="nav-toggle" type="button" aria-label="Меню" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <svg class="sigil" viewBox="0 0 200 200" aria-hidden="true">
+        <circle cx="100" cy="100" r="92" />
+        <circle cx="100" cy="100" r="72" />
+        <circle cx="100" cy="100" r="42" />
+        <path d="M100 12 L178 150 L22 150 Z" />
+        <path d="M100 188 L22 50 L178 50 Z" />
+        <path d="M100 58 L142 100 L100 142 L58 100 Z" />
+        <circle class="core" cx="100" cy="100" r="5" />
+      </svg>
+
+      <div class="hero-inner">
+        <p class="eyebrow">Закрытый круг · eu.shyminers.fun · 26.2</p>
+        <h1>KULT</h1>
+        <p class="tagline">Вступай в круг избранных.</p>
+        <p class="manifesto">
+          Свои события, свои земли и свои правила. Всё, что происходит
+          в сезоне, сохраняется внутри круга.
+        </p>
+        <div class="hero-actions">
+          <a class="btn solid" href="https://discord.gg/DMgXYqc8Jb" target="_blank" rel="noopener">Вступить в круг избранных</a>
+          <a class="btn line" href="#charter">Устав</a>
+        </div>
+        <div class="counters" id="counters"></div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>КРУГ ИЗБРАННЫХ <i>◇</i> СВОИ РИТУАЛЫ <i>◇</i> ИСТОРИЯ СЕЗОНА <i>◇</i> ПАМЯТЬ ФРАКЦИИ <i>◇</i></span>
+        <span>КРУГ ИЗБРАННЫХ <i>◇</i> СВОИ РИТУАЛЫ <i>◇</i> ИСТОРИЯ СЕЗОНА <i>◇</i> ПАМЯТЬ ФРАКЦИИ <i>◇</i></span>
+      </div>
+    </div>
+
+    <section class="section" id="about">
+      <div class="section-head">
+        <span class="kicker">I / О нас</span>
+        <h2>Круг избранных</h2>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <span class="pillar-num">01</span>
+          <h3>Свои ритуалы</h3>
+          <p>События, о которых не знают вне круга. Каждый из них оставляет след в сезоне.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar-num">02</span>
+          <h3>Земля круга</h3>
+          <p>Свои места, свои границы и порядок, который устанавливают только свои.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar-num">03</span>
+          <h3>Право голоса</h3>
+          <p>Особые права на сервере и свой голос в решениях фракции.</p>
+        </article>
+      </div>
+      <p class="section-note">Сервер <strong>eu.shyminers.fun</strong> · версия <strong>26.2</strong>.</p>
+    </section>
+
+    <section class="section" id="structure">
+      <div class="section-head">
+        <span class="kicker">II / Структура</span>
+        <h2>Иерархия круга</h2>
+      </div>
+      <div class="tiers">
+        <article class="tier tier-head">
+          <span class="tier-mark">◇</span>
+          <h3>Глава</h3>
+          <p>assse4kaaa</p>
+        </article>
+        <article class="tier">
+          <span class="tier-mark">◆</span>
+          <h3>Замы</h3>
+          <p>UnfiXabllE · Rad1ate</p>
+        </article>
+        <article class="tier">
+          <span class="tier-mark">◈</span>
+          <h3>Круг</h3>
+          <p>Посвящённые, ведущие историю сезона</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="birthdays">
+      <div class="section-head">
+        <span class="kicker">III / Дни рождения</span>
+        <h2>Памятные даты</h2>
+        <p class="section-note">Смертные забывают. Круг запоминает. Список собирается из Discord-канала.</p>
+      </div>
+      <div class="birthday-grid" id="birthday-list"></div>
+    </section>
+
+    <section class="section" id="members">
+      <div class="section-head">
+        <span class="kicker">IV / Состав</span>
+        <h2>Посвящённые</h2>
+        <p class="section-note" id="members-note"></p>
+      </div>
+      <div class="member-grid" id="member-list"></div>
+    </section>
+
+    <section class="section" id="charter">
+      <div class="section-head">
+        <span class="kicker">V / Устав</span>
+        <h2>Внутренний круг</h2>
+      </div>
+      <div class="charter">
+        <p class="charter-lead">
+          Не каждый попадает внутрь. Здесь свои ритуалы, свои земли
+          и свои правила.
+        </p>
+        <p class="charter-lead">
+          Каждый сезон становится частью истории, которую пишут
+          только посвящённые.
+        </p>
+        <p class="charter-sign">Вступай в круг избранных.</p>
+        <a class="btn line" href="https://discord.gg/DMgXYqc8Jb" target="_blank" rel="noopener">Заявка вступления</a>
+      </div>
+    </section>
+
+    <section class="section" id="channels">
+      <div class="section-head">
+        <span class="kicker">VI / Каналы</span>
+        <h2>Внутри сервера</h2>
+        <p class="section-note">Структура взята из Discord-сервера фракции.</p>
+      </div>
+      <div class="channel-list">
+        <a class="channel" href="https://discord.gg/DMgXYqc8Jb" target="_blank" rel="noopener"><span>🕷️</span><b>︙правила</b><i>устав круга</i></a>
+        <a class="channel" href="https://discord.gg/DMgXYqc8Jb" target="_blank" rel="noopener"><span>🖤</span><b>︙гость-чат</b><i>первый порог</i></a>
+        <a class="channel" href="https://discord.gg/DMgXYqc8Jb" target="_blank" rel="noopener"><span>☠️</span><b>︙общий-чат</b><i>голоса участников</i></a>
+        <a class="channel" href="https://discord.gg/DMgXYqc8Jb" target="_blank" rel="noopener"><span>💬</span><b>︙клан-чат</b><i>внутренние разговоры</i></a>
+        <a class="channel" href="https://discord.gg/DMgXYqc8Jb" target="_blank" rel="noopener"><span>♟️</span><b>︙новости</b><i>события сезона</i></a>
+        <a class="channel" href="https://discord.gg/DMgXYqc8Jb" target="_blank" rel="noopener"><span>📑</span><b>︙заявки</b><i>вступление в круг</i></a>
+      </div>
+    </section>
+
+    <section class="section" id="fines">
+      <div class="section-head">
+        <span class="kicker">VII / Порядок</span>
+        <h2>Штрафы</h2>
+      </div>
+      <div class="grid two">
+        <article class="card">
+          <h3>Актуальные штрафы</h3>
+          <div id="current-fines"></div>
+          <p class="muted">Сундук штрафов: <code id="fine-chest"></code></p>
+        </article>
+        <article class="card">
+          <h3>Последние решения</h3>
+          <div class="table-wrap"><table id="fine-history"></table></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="stats">
+      <div class="section-head">
+        <span class="kicker">VIII / Летопись</span>
+        <h2>Время в сезоне</h2>
+        <p class="section-note" id="stats-note"></p>
+      </div>
+      <div class="card table-wrap leaderboard-card"><table id="leaderboard"></table></div>
+    </section>
+
+    <section class="section" id="bot">
+      <div class="section-head">
+        <span class="kicker">IX / Бот</span>
+        <h2>Присутствие в Discord</h2>
+      </div>
+      <div class="card bot-card">
+        <p>
+          У фракции есть свой бот в Discord. Он следит за составом и временем
+          в игре, ведёт журнал входов, выписывает штрафы и проводит голосования.
+          Все команды доступны прямо на сервере.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="footer-mark">◇ KULT</span>
+    <span>История сезона пишется здесь.</span>
+    <span id="generated"></span>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
