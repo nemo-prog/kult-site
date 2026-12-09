@@ -1,6 +1,6 @@
 // Сгенерировано generate-site-data.js — не редактируйте вручную.
 window.SITE_DATA = {
-  "generatedAt": "2026-12-08T12:39:11.874Z",
+  "generatedAt": "2026-12-09T16:46:07.079Z",
   "members": [
     "assse4kaaa",
     "UnfiXabllE",
@@ -8,7 +8,6 @@ window.SITE_DATA = {
     "Yuuuli4kaaa",
     "TW1_Nemo_vv",
     "Rip_traf1",
-    "TwixLegend",
     "NsLulo",
     "Kelly_i",
     "helldmanass",
@@ -189,28 +188,28 @@ window.SITE_DATA = {
   "leaderboard": [
     {
       "nick": "Nemo_vv",
-      "all": 170.4,
-      "week": 39.1
-    },
-    {
-      "nick": "TW1_Nemo_vv",
-      "all": 83.2,
-      "week": 0
+      "all": 204.1,
+      "week": 72.8
     },
     {
       "nick": "UnfiXabllE",
-      "all": 78.5,
-      "week": 33.3
+      "all": 97.4,
+      "week": 52.2
     },
     {
-      "nick": "Rip_traf1",
-      "all": 40.5,
-      "week": 3.9
+      "nick": "TW1_Nemo_vv",
+      "all": 95.8,
+      "week": 12.6
     },
     {
       "nick": "Rad1ate",
-      "all": 39.8,
-      "week": 14.1
+      "all": 56.3,
+      "week": 30.6
+    },
+    {
+      "nick": "Rip_traf1",
+      "all": 42.3,
+      "week": 5.7
     },
     {
       "nick": "NsLulo",
@@ -234,13 +233,18 @@ window.SITE_DATA = {
     },
     {
       "nick": "helldmanass",
-      "all": 9.3,
-      "week": 3.8
+      "all": 11.4,
+      "week": 5.8
     },
     {
       "nick": "Itz_fuzetea",
-      "all": 6.3,
-      "week": 6.3
+      "all": 8.4,
+      "week": 8.4
+    },
+    {
+      "nick": "TwixLegend",
+      "all": 3.3,
+      "week": 3.3
     },
     {
       "nick": "arturichort",
@@ -253,13 +257,18 @@ window.SITE_DATA = {
       "week": 1.7
     }
   ],
-  "currentFines": [
-    {
-      "nick": "UnfiXabllE",
-      "ar": 20
-    }
-  ],
+  "currentFines": [],
   "history": [
+    {
+      "at": "2026-12-08T18:51:20.024Z",
+      "action": "manual_remove",
+      "nick": "UnfiXabllE",
+      "ar": 20,
+      "victim": "",
+      "reason": "",
+      "total": 0,
+      "votes": ""
+    },
     {
       "at": "2026-12-06T21:22:14.064Z",
       "action": "vote_keep",
@@ -301,8 +310,8 @@ window.SITE_DATA = {
       "votes": ""
     }
   ],
-  "totalHours": 509.6981675,
-  "weekHours": 103.64883222222223,
+  "totalHours": 600.5221988888889,
+  "weekHours": 194.4728636111111,
   "allies": [
     "NEB",
     "IMP",
