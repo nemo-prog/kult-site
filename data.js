@@ -1,6 +1,6 @@
 // Сгенерировано generate-site-data.js — не редактируйте вручную.
 window.SITE_DATA = {
-  "generatedAt": "2026-12-09T19:48:33.926Z",
+  "generatedAt": "2026-12-09T19:58:34.204Z",
   "members": [
     "assse4kaaa",
     "UnfiXabllE",
@@ -193,18 +193,18 @@ window.SITE_DATA = {
     },
     {
       "nick": "TW1_Nemo_vv",
-      "all": 97.2,
-      "week": 14
+      "all": 97.4,
+      "week": 14.2
     },
     {
       "nick": "UnfiXabllE",
-      "all": 85.5,
-      "week": 40.3
+      "all": 85.6,
+      "week": 40.5
     },
     {
       "nick": "Rad1ate",
-      "all": 45.8,
-      "week": 20.1
+      "all": 45.9,
+      "week": 20.2
     },
     {
       "nick": "Rip_traf1",
@@ -255,7 +255,7 @@ window.SITE_DATA = {
   "currentFines": [
     {
       "nick": "Rad1ate",
-      "ar": 5700
+      "ar": 5840
     },
     {
       "nick": "UnfiXabllE",
@@ -264,128 +264,128 @@ window.SITE_DATA = {
   ],
   "history": [
     {
-      "at": "2026-12-09T19:48:28.417Z",
-      "action": "auto",
-      "nick": "Rad1ate",
-      "ar": 20,
-      "victim": "UnfiXabllE",
-      "reason": "свой же, KLT",
-      "total": 5700,
-      "votes": ""
-    },
-    {
-      "at": "2026-12-09T19:48:21.418Z",
-      "action": "auto",
-      "nick": "Rad1ate",
-      "ar": 20,
-      "victim": "UnfiXabllE",
-      "reason": "свой же, KLT",
-      "total": 5680,
-      "votes": ""
-    },
-    {
-      "at": "2026-12-09T19:48:14.437Z",
-      "action": "auto",
-      "nick": "Rad1ate",
-      "ar": 20,
-      "victim": "UnfiXabllE",
-      "reason": "свой же, KLT",
-      "total": 5660,
-      "votes": ""
-    },
-    {
-      "at": "2026-12-09T19:48:10.246Z",
+      "at": "2026-12-09T19:58:11.081Z",
       "action": "vote_keep",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "",
       "reason": "",
-      "total": 5640,
+      "total": 5840,
       "votes": "0/0"
     },
     {
-      "at": "2026-12-09T19:48:10.072Z",
+      "at": "2026-12-09T19:58:11.027Z",
       "action": "vote_keep",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "",
       "reason": "",
-      "total": 5640,
+      "total": 5840,
       "votes": "0/0"
     },
     {
-      "at": "2026-12-09T19:48:07.439Z",
-      "action": "auto",
-      "nick": "Rad1ate",
-      "ar": 20,
-      "victim": "UnfiXabllE",
-      "reason": "свой же, KLT",
-      "total": 5640,
-      "votes": ""
-    },
-    {
-      "at": "2026-12-09T19:48:07.034Z",
+      "at": "2026-12-09T19:58:07.096Z",
       "action": "vote_keep",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "",
       "reason": "",
-      "total": 5620,
+      "total": 5840,
       "votes": "0/0"
     },
     {
-      "at": "2026-12-09T19:48:05.166Z",
+      "at": "2026-12-09T19:58:05.611Z",
       "action": "vote_keep",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "",
       "reason": "",
-      "total": 5620,
+      "total": 5840,
       "votes": "0/0"
     },
     {
-      "at": "2026-12-09T19:48:00.456Z",
-      "action": "auto",
-      "nick": "Rad1ate",
-      "ar": 20,
-      "victim": "UnfiXabllE",
-      "reason": "свой же, KLT",
-      "total": 5620,
-      "votes": ""
-    },
-    {
-      "at": "2026-12-09T19:47:53.421Z",
-      "action": "auto",
-      "nick": "Rad1ate",
-      "ar": 20,
-      "victim": "UnfiXabllE",
-      "reason": "свой же, KLT",
-      "total": 5600,
-      "votes": ""
-    },
-    {
-      "at": "2026-12-09T19:47:46.427Z",
-      "action": "auto",
-      "nick": "Rad1ate",
-      "ar": 20,
-      "victim": "UnfiXabllE",
-      "reason": "свой же, KLT",
-      "total": 5580,
-      "votes": ""
-    },
-    {
-      "at": "2026-12-09T19:47:40.115Z",
+      "at": "2026-12-09T19:57:42.540Z",
       "action": "vote_keep",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "",
       "reason": "",
-      "total": 5560,
+      "total": 5840,
+      "votes": "0/0"
+    },
+    {
+      "at": "2026-12-09T19:57:40.977Z",
+      "action": "vote_keep",
+      "nick": "Rad1ate",
+      "ar": 20,
+      "victim": "",
+      "reason": "",
+      "total": 5840,
+      "votes": "0/0"
+    },
+    {
+      "at": "2026-12-09T19:57:40.521Z",
+      "action": "vote_keep",
+      "nick": "Rad1ate",
+      "ar": 20,
+      "victim": "",
+      "reason": "",
+      "total": 5840,
+      "votes": "0/0"
+    },
+    {
+      "at": "2026-12-09T19:57:39.292Z",
+      "action": "vote_keep",
+      "nick": "Rad1ate",
+      "ar": 20,
+      "victim": "",
+      "reason": "",
+      "total": 5840,
+      "votes": "0/0"
+    },
+    {
+      "at": "2026-12-09T19:57:35.316Z",
+      "action": "vote_keep",
+      "nick": "Rad1ate",
+      "ar": 20,
+      "victim": "",
+      "reason": "",
+      "total": 5840,
+      "votes": "0/0"
+    },
+    {
+      "at": "2026-12-09T19:57:11.185Z",
+      "action": "vote_keep",
+      "nick": "Rad1ate",
+      "ar": 20,
+      "victim": "",
+      "reason": "",
+      "total": 5840,
+      "votes": "0/0"
+    },
+    {
+      "at": "2026-12-09T19:57:10.619Z",
+      "action": "vote_keep",
+      "nick": "Rad1ate",
+      "ar": 20,
+      "victim": "",
+      "reason": "",
+      "total": 5840,
+      "votes": "0/0"
+    },
+    {
+      "at": "2026-12-09T19:57:07.919Z",
+      "action": "vote_keep",
+      "nick": "Rad1ate",
+      "ar": 20,
+      "victim": "",
+      "reason": "",
+      "total": 5840,
       "votes": "0/0"
     }
   ],
-  "totalHours": 552.4189252777778,
-  "weekHours": 146.36959,
+  "totalHours": 552.9189386111111,
+  "weekHours": 146.86960333333334,
   "allies": [
     "NEB",
     "IMP",
