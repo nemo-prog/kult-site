@@ -1,6 +1,6 @@
 // Сгенерировано generate-site-data.js — не редактируйте вручную.
 window.SITE_DATA = {
-  "generatedAt": "2026-12-09T19:08:33.976Z",
+  "generatedAt": "2026-12-09T19:08:39.961Z",
   "members": [
     "assse4kaaa",
     "UnfiXabllE",
@@ -255,10 +255,20 @@ window.SITE_DATA = {
   "currentFines": [
     {
       "nick": "Rad1ate",
-      "ar": 700
+      "ar": 720
     }
   ],
   "history": [
+    {
+      "at": "2026-12-09T19:08:36.897Z",
+      "action": "auto",
+      "nick": "Rad1ate",
+      "ar": 20,
+      "victim": "UnfiXabllE",
+      "reason": "свой же, KLT",
+      "total": 720,
+      "votes": ""
+    },
     {
       "at": "2026-12-09T19:08:26.550Z",
       "action": "auto",
@@ -367,16 +377,6 @@ window.SITE_DATA = {
       "victim": "UnfiXabllE",
       "reason": "свой же, KLT",
       "total": 500,
-      "votes": ""
-    },
-    {
-      "at": "2026-12-09T19:00:50.298Z",
-      "action": "auto",
-      "nick": "Rad1ate",
-      "ar": 20,
-      "victim": "UnfiXabllE",
-      "reason": "свой же, KLT",
-      "total": 480,
       "votes": ""
     }
   ],
