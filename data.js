@@ -1,6 +1,6 @@
 // Сгенерировано generate-site-data.js — не редактируйте вручную.
 window.SITE_DATA = {
-  "generatedAt": "2026-12-09T18:59:55.697Z",
+  "generatedAt": "2026-12-09T19:00:55.211Z",
   "members": [
     "assse4kaaa",
     "UnfiXabllE",
@@ -193,7 +193,7 @@ window.SITE_DATA = {
     },
     {
       "nick": "TW1_Nemo_vv",
-      "all": 96.4,
+      "all": 96.5,
       "week": 13.2
     },
     {
@@ -255,10 +255,40 @@ window.SITE_DATA = {
   "currentFines": [
     {
       "nick": "Rad1ate",
-      "ar": 420
+      "ar": 480
     }
   ],
   "history": [
+    {
+      "at": "2026-12-09T19:00:50.298Z",
+      "action": "auto",
+      "nick": "Rad1ate",
+      "ar": 20,
+      "victim": "UnfiXabllE",
+      "reason": "свой же, KLT",
+      "total": 480,
+      "votes": ""
+    },
+    {
+      "at": "2026-12-09T19:00:43.287Z",
+      "action": "auto",
+      "nick": "Rad1ate",
+      "ar": 20,
+      "victim": "UnfiXabllE",
+      "reason": "свой же, KLT",
+      "total": 460,
+      "votes": ""
+    },
+    {
+      "at": "2026-12-09T19:00:36.533Z",
+      "action": "auto",
+      "nick": "Rad1ate",
+      "ar": 20,
+      "victim": "UnfiXabllE",
+      "reason": "свой же, KLT",
+      "total": 440,
+      "votes": ""
+    },
     {
       "at": "2026-12-09T18:56:05.426Z",
       "action": "auto",
@@ -348,40 +378,10 @@ window.SITE_DATA = {
       "reason": "свой же, KLT",
       "total": 260,
       "votes": ""
-    },
-    {
-      "at": "2026-12-09T18:55:56.426Z",
-      "action": "auto",
-      "nick": "Rad1ate",
-      "ar": 20,
-      "victim": "UnfiXabllE",
-      "reason": "свой же, KLT",
-      "total": 240,
-      "votes": ""
-    },
-    {
-      "at": "2026-12-09T18:55:55.426Z",
-      "action": "auto",
-      "nick": "Rad1ate",
-      "ar": 20,
-      "victim": "UnfiXabllE",
-      "reason": "свой же, KLT",
-      "total": 220,
-      "votes": ""
-    },
-    {
-      "at": "2026-12-09T18:55:54.426Z",
-      "action": "auto",
-      "nick": "Rad1ate",
-      "ar": 20,
-      "victim": "UnfiXabllE",
-      "reason": "свой же, KLT",
-      "total": 200,
-      "votes": ""
     }
   ],
-  "totalHours": 550.1045658333334,
-  "weekHours": 144.05523055555557,
+  "totalHours": 550.1154580555556,
+  "weekHours": 144.06612277777776,
   "allies": [
     "NEB",
     "IMP",
