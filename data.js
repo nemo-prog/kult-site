@@ -1,6 +1,6 @@
 // Сгенерировано generate-site-data.js — не редактируйте вручную.
 window.SITE_DATA = {
-  "generatedAt": "2026-12-09T19:14:16.654Z",
+  "generatedAt": "2026-12-09T19:18:33.808Z",
   "members": [
     "assse4kaaa",
     "UnfiXabllE",
@@ -194,7 +194,7 @@ window.SITE_DATA = {
     {
       "nick": "TW1_Nemo_vv",
       "all": 96.7,
-      "week": 13.4
+      "week": 13.5
     },
     {
       "nick": "UnfiXabllE",
@@ -255,133 +255,133 @@ window.SITE_DATA = {
   "currentFines": [
     {
       "nick": "Rad1ate",
-      "ar": 1120
+      "ar": 1840
     }
   ],
   "history": [
     {
-      "at": "2026-12-09T19:14:10.510Z",
+      "at": "2026-12-09T19:18:29.575Z",
       "action": "auto",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "UnfiXabllE",
       "reason": "свой же, KLT",
-      "total": 1120,
+      "total": 1840,
       "votes": ""
     },
     {
-      "at": "2026-12-09T19:14:04.129Z",
+      "at": "2026-12-09T19:18:22.572Z",
       "action": "auto",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "UnfiXabllE",
       "reason": "свой же, KLT",
-      "total": 1100,
+      "total": 1820,
       "votes": ""
     },
     {
-      "at": "2026-12-09T19:13:56.535Z",
+      "at": "2026-12-09T19:18:15.568Z",
       "action": "auto",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "UnfiXabllE",
       "reason": "свой же, KLT",
-      "total": 1080,
+      "total": 1800,
       "votes": ""
     },
     {
-      "at": "2026-12-09T19:10:32.500Z",
+      "at": "2026-12-09T19:18:08.574Z",
       "action": "auto",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "UnfiXabllE",
       "reason": "свой же, KLT",
-      "total": 1060,
+      "total": 1780,
       "votes": ""
     },
     {
-      "at": "2026-12-09T19:10:25.542Z",
+      "at": "2026-12-09T19:18:01.565Z",
       "action": "auto",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "UnfiXabllE",
       "reason": "свой же, KLT",
-      "total": 1040,
+      "total": 1760,
       "votes": ""
     },
     {
-      "at": "2026-12-09T19:10:18.533Z",
+      "at": "2026-12-09T19:17:54.559Z",
       "action": "auto",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "UnfiXabllE",
       "reason": "свой же, KLT",
-      "total": 1020,
+      "total": 1740,
       "votes": ""
     },
     {
-      "at": "2026-12-09T19:10:11.502Z",
+      "at": "2026-12-09T19:17:47.546Z",
       "action": "auto",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "UnfiXabllE",
       "reason": "свой же, KLT",
-      "total": 1000,
+      "total": 1720,
       "votes": ""
     },
     {
-      "at": "2026-12-09T19:10:04.551Z",
+      "at": "2026-12-09T19:17:40.761Z",
       "action": "auto",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "UnfiXabllE",
       "reason": "свой же, KLT",
-      "total": 980,
+      "total": 1700,
       "votes": ""
     },
     {
-      "at": "2026-12-09T19:09:57.847Z",
+      "at": "2026-12-09T19:17:33.831Z",
       "action": "auto",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "UnfiXabllE",
       "reason": "свой же, KLT",
-      "total": 960,
+      "total": 1680,
       "votes": ""
     },
     {
-      "at": "2026-12-09T19:09:50.529Z",
+      "at": "2026-12-09T19:17:26.518Z",
       "action": "auto",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "UnfiXabllE",
       "reason": "свой же, KLT",
-      "total": 940,
+      "total": 1660,
       "votes": ""
     },
     {
-      "at": "2026-12-09T19:09:43.510Z",
+      "at": "2026-12-09T19:17:19.518Z",
       "action": "auto",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "UnfiXabllE",
       "reason": "свой же, KLT",
-      "total": 920,
+      "total": 1640,
       "votes": ""
     },
     {
-      "at": "2026-12-09T19:09:36.514Z",
+      "at": "2026-12-09T19:17:12.614Z",
       "action": "auto",
       "nick": "Rad1ate",
       "ar": 20,
       "victim": "UnfiXabllE",
       "reason": "свой же, KLT",
-      "total": 900,
+      "total": 1620,
       "votes": ""
     }
   ],
-  "totalHours": 550.6934416666667,
-  "weekHours": 144.6441063888889,
+  "totalHours": 550.7717908333333,
+  "weekHours": 144.72245555555557,
   "allies": [
     "NEB",
     "IMP",
