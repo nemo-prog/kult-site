@@ -1,6 +1,6 @@
 // Сгенерировано generate-site-data.js — не редактируйте вручную.
 window.SITE_DATA = {
-  "generatedAt": "2026-12-09T20:28:34.071Z",
+  "generatedAt": "2026-12-09T20:38:34.331Z",
   "members": [
     "assse4kaaa",
     "UnfiXabllE",
@@ -193,18 +193,18 @@ window.SITE_DATA = {
     },
     {
       "nick": "TW1_Nemo_vv",
-      "all": 97.9,
-      "week": 14.7
+      "all": 98.1,
+      "week": 14.8
     },
     {
       "nick": "UnfiXabllE",
-      "all": 86.1,
-      "week": 41
+      "all": 86.3,
+      "week": 41.1
     },
     {
       "nick": "Rad1ate",
-      "all": 46.4,
-      "week": 20.7
+      "all": 46.6,
+      "week": 20.9
     },
     {
       "nick": "Rip_traf1",
@@ -268,6 +268,26 @@ window.SITE_DATA = {
     }
   ],
   "history": [
+    {
+      "at": "2026-12-09T20:36:08.810Z",
+      "action": "vote_keep",
+      "nick": "UnfiXabllE",
+      "ar": 20,
+      "victim": "",
+      "reason": "",
+      "total": 3060,
+      "votes": "0/0"
+    },
+    {
+      "at": "2026-12-09T20:32:10.965Z",
+      "action": "vote_keep",
+      "nick": "UnfiXabllE",
+      "ar": 20,
+      "victim": "",
+      "reason": "",
+      "total": 3060,
+      "votes": "0/0"
+    },
     {
       "at": "2026-12-09T20:20:08.540Z",
       "action": "vote_keep",
@@ -367,30 +387,10 @@ window.SITE_DATA = {
       "reason": "",
       "total": 5780,
       "votes": "0/0"
-    },
-    {
-      "at": "2026-12-09T20:18:43.945Z",
-      "action": "vote_keep",
-      "nick": "Rad1ate",
-      "ar": 20,
-      "victim": "",
-      "reason": "",
-      "total": 5780,
-      "votes": "0/0"
-    },
-    {
-      "at": "2026-12-09T20:18:43.413Z",
-      "action": "vote_keep",
-      "nick": "Rad1ate",
-      "ar": 20,
-      "victim": "",
-      "reason": "",
-      "total": 5780,
-      "votes": "0/0"
     }
   ],
-  "totalHours": 554.5979394444445,
-  "weekHours": 148.54860416666668,
+  "totalHours": 555.0979561111111,
+  "weekHours": 149.04862083333333,
   "allies": [
     "NEB",
     "IMP",
