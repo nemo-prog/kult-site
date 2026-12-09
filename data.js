@@ -1,6 +1,6 @@
 // Сгенерировано generate-site-data.js — не редактируйте вручную.
 window.SITE_DATA = {
-  "generatedAt": "2026-12-09T17:56:08.247Z",
+  "generatedAt": "2026-12-09T18:06:23.302Z",
   "members": [
     "assse4kaaa",
     "UnfiXabllE",
@@ -188,12 +188,7 @@ window.SITE_DATA = {
   "leaderboard": [
     {
       "nick": "Nemo_vv",
-      "all": 205.1,
-      "week": 73.8
-    },
-    {
-      "nick": "UnfiXabllE",
-      "all": 98.3,
+      "all": 184.5,
       "week": 53.2
     },
     {
@@ -202,14 +197,19 @@ window.SITE_DATA = {
       "week": 12.6
     },
     {
+      "nick": "UnfiXabllE",
+      "all": 84.4,
+      "week": 39.2
+    },
+    {
       "nick": "Rad1ate",
-      "all": 57.2,
-      "week": 31.5
+      "all": 44.7,
+      "week": 19
     },
     {
       "nick": "Rip_traf1",
-      "all": 43.3,
-      "week": 6.7
+      "all": 40.8,
+      "week": 4.1
     },
     {
       "nick": "NsLulo",
@@ -233,18 +233,13 @@ window.SITE_DATA = {
     },
     {
       "nick": "helldmanass",
-      "all": 11.4,
-      "week": 5.8
+      "all": 10.1,
+      "week": 4.5
     },
     {
       "nick": "Itz_fuzetea",
-      "all": 8.4,
-      "week": 8.4
-    },
-    {
-      "nick": "TwixLegend",
-      "all": 3.3,
-      "week": 3.3
+      "all": 6.3,
+      "week": 6.3
     },
     {
       "nick": "arturichort",
@@ -255,6 +250,11 @@ window.SITE_DATA = {
       "nick": "Dimasik667",
       "all": 1.7,
       "week": 1.7
+    },
+    {
+      "nick": "TwixLegend",
+      "all": 1.1,
+      "week": 1.1
     }
   ],
   "currentFines": [],
@@ -310,8 +310,8 @@ window.SITE_DATA = {
       "votes": ""
     }
   ],
-  "totalHours": 604.3001280555555,
-  "weekHours": 198.25079277777778,
+  "totalHours": 549.0602891666666,
+  "weekHours": 143.01095388888888,
   "allies": [
     "NEB",
     "IMP",
