@@ -1,6 +1,6 @@
 // Сгенерировано generate-site-data.js — не редактируйте вручную.
 window.SITE_DATA = {
-  "generatedAt": "2026-12-09T19:07:29.688Z",
+  "generatedAt": "2026-12-09T19:08:33.976Z",
   "members": [
     "assse4kaaa",
     "UnfiXabllE",
@@ -194,7 +194,7 @@ window.SITE_DATA = {
     {
       "nick": "TW1_Nemo_vv",
       "all": 96.6,
-      "week": 13.3
+      "week": 13.4
     },
     {
       "nick": "UnfiXabllE",
@@ -255,10 +255,30 @@ window.SITE_DATA = {
   "currentFines": [
     {
       "nick": "Rad1ate",
-      "ar": 660
+      "ar": 700
     }
   ],
   "history": [
+    {
+      "at": "2026-12-09T19:08:26.550Z",
+      "action": "auto",
+      "nick": "Rad1ate",
+      "ar": 20,
+      "victim": "UnfiXabllE",
+      "reason": "свой же, KLT",
+      "total": 700,
+      "votes": ""
+    },
+    {
+      "at": "2026-12-09T19:08:19.631Z",
+      "action": "auto",
+      "nick": "Rad1ate",
+      "ar": 20,
+      "victim": "UnfiXabllE",
+      "reason": "свой же, KLT",
+      "total": 680,
+      "votes": ""
+    },
     {
       "at": "2026-12-09T19:01:53.533Z",
       "action": "auto",
@@ -358,30 +378,10 @@ window.SITE_DATA = {
       "reason": "свой же, KLT",
       "total": 480,
       "votes": ""
-    },
-    {
-      "at": "2026-12-09T19:00:43.287Z",
-      "action": "auto",
-      "nick": "Rad1ate",
-      "ar": 20,
-      "victim": "UnfiXabllE",
-      "reason": "свой же, KLT",
-      "total": 460,
-      "votes": ""
-    },
-    {
-      "at": "2026-12-09T19:00:36.533Z",
-      "action": "auto",
-      "nick": "Rad1ate",
-      "ar": 20,
-      "victim": "UnfiXabllE",
-      "reason": "свой же, KLT",
-      "total": 440,
-      "votes": ""
     }
   ],
-  "totalHours": 550.4226875,
-  "weekHours": 144.37335222222222,
+  "totalHours": 550.4392577777778,
+  "weekHours": 144.3899225,
   "allies": [
     "NEB",
     "IMP",
