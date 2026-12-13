@@ -1,6 +1,6 @@
 // Сгенерировано generate-site-data.js — не редактируйте вручную.
 window.SITE_DATA = {
-  "generatedAt": "2026-12-13T17:03:30.974Z",
+  "generatedAt": "2026-12-13T17:13:15.900Z",
   "members": [
     "assse4kaaa",
     "UnfiXabllE",
@@ -188,43 +188,43 @@ window.SITE_DATA = {
   "leaderboard": [
     {
       "nick": "Nemo_vv",
-      "all": 227.3,
-      "week": 96
+      "all": 227.5,
+      "week": 0.2
     },
     {
       "nick": "TW1_Nemo_vv",
       "all": 101.6,
-      "week": 18.4
+      "week": 0
     },
     {
       "nick": "UnfiXabllE",
       "all": 94.4,
-      "week": 49.2
+      "week": 0
     },
     {
       "nick": "Rad1ate",
       "all": 58.6,
-      "week": 32.9
+      "week": 0
     },
     {
       "nick": "Rip_traf1",
-      "all": 45.1,
-      "week": 8.5
+      "all": 45.3,
+      "week": 0.2
     },
     {
       "nick": "NsLulo",
       "all": 25,
-      "week": 0.3
+      "week": 0
     },
     {
       "nick": "assse4kaaa",
       "all": 24.9,
-      "week": 1.9
+      "week": 0
     },
     {
       "nick": "helldmanass",
-      "all": 14.7,
-      "week": 9.1
+      "all": 14.9,
+      "week": 0.2
     },
     {
       "nick": "kujos",
@@ -239,7 +239,7 @@ window.SITE_DATA = {
     {
       "nick": "Itz_fuzetea",
       "all": 6.3,
-      "week": 6.3
+      "week": 0
     },
     {
       "nick": "arturichort",
@@ -249,12 +249,12 @@ window.SITE_DATA = {
     {
       "nick": "Dimasik667",
       "all": 1.7,
-      "week": 1.7
+      "week": 0
     },
     {
       "nick": "__MrTNT__",
       "all": 0.2,
-      "week": 0.2
+      "week": 0
     }
   ],
   "currentFines": [],
@@ -380,8 +380,8 @@ window.SITE_DATA = {
       "votes": "0/0"
     }
   ],
-  "totalHours": 630.6513288888889,
-  "weekHours": 224.6019936111111,
+  "totalHours": 631.1513313888889,
+  "weekHours": 0.5000025,
   "allies": [
     "NEB",
     "IMP",
