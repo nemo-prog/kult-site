@@ -264,30 +264,6 @@ strong { color: #d6d0c4; font-weight: 600; }
   50% { text-shadow: 0 0 26px rgba(142, 32, 36, .35); }
 }
 
-.ticker {
-  position: relative;
-  z-index: 1;
-  overflow: hidden;
-  border-top: 1px solid var(--silver-line);
-  border-bottom: 1px solid var(--silver-line);
-  background: rgba(58, 14, 19, .2);
-}
-.ticker-track {
-  display: flex;
-  width: max-content;
-  animation: marquee 40s linear infinite;
-}
-.ticker-track span {
-  flex: 0 0 auto;
-  padding: 12px 0;
-  font-size: 10px;
-  letter-spacing: .3em;
-  color: var(--silver);
-  opacity: .65;
-  white-space: nowrap;
-}
-.ticker-track i { color: var(--blood); font-style: normal; margin: 0 18px; }
-@keyframes marquee { to { transform: translateX(-50%); } }
 .tagline {
   margin: 8px 0 0;
   font: italic 400 24px/1.4 Georgia, serif;
