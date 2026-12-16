@@ -1,6 +1,6 @@
 // Сгенерировано generate-site-data.js — не редактируйте вручную.
 window.SITE_DATA = {
-  "generatedAt": "2026-12-16T14:37:29.963Z",
+  "generatedAt": "2026-12-16T14:42:58.027Z",
   "members": [
     "assse4kaaa",
     "UnfiXabllE",
@@ -189,8 +189,8 @@ window.SITE_DATA = {
   "leaderboard": [
     {
       "nick": "Nemo_vv",
-      "all": 283.2,
-      "week": 51.9
+      "all": 283.3,
+      "week": 52
     },
     {
       "nick": "UnfiXabllE",
@@ -209,8 +209,8 @@ window.SITE_DATA = {
     },
     {
       "nick": "Rip_traf1",
-      "all": 70,
-      "week": 20.9
+      "all": 70.1,
+      "week": 21
     },
     {
       "nick": "NsLulo",
@@ -386,8 +386,8 @@ window.SITE_DATA = {
       "votes": "0/0"
     }
   ],
-  "totalHours": 768.7226605555555,
-  "weekHours": 122.2567725,
+  "totalHours": 768.8893277777778,
+  "weekHours": 122.42343972222223,
   "allies": [
     "NEB",
     "IMP",
