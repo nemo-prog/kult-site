@@ -1,6 +1,6 @@
 // Сгенерировано generate-site-data.js — не редактируйте вручную.
 window.SITE_DATA = {
-  "generatedAt": "2026-12-19T16:18:24.952Z",
+  "generatedAt": "2026-12-19T16:19:28.100Z",
   "members": [
     "assse4kaaa",
     "UnfiXabllE",
@@ -386,8 +386,8 @@ window.SITE_DATA = {
       "votes": "0/0"
     }
   ],
-  "totalHours": 852.6139572222222,
-  "weekHours": 206.14806916666666,
+  "totalHours": 852.6253855555556,
+  "weekHours": 206.1594975,
   "allies": [
     "NEB",
     "IMP",
