@@ -1,6 +1,6 @@
 // Сгенерировано generate-site-data.js — не редактируйте вручную.
 window.SITE_DATA = {
-  "generatedAt": "2026-12-25T18:11:29.508Z",
+  "generatedAt": "2026-12-25T18:21:25.621Z",
   "members": [
     "assse4kaaa",
     "UnfiXabllE",
@@ -158,6 +158,12 @@ window.SITE_DATA = {
     {
       "name": "Luttecek",
       "day": 2,
+      "month": 11,
+      "year": "2012"
+    },
+    {
+      "name": "zip_fox",
+      "day": 9,
       "month": 11,
       "year": "2012"
     },
