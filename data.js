@@ -1,6 +1,6 @@
 // Сгенерировано generate-site-data.js — не редактируйте вручную.
 window.SITE_DATA = {
-  "generatedAt": "2026-12-27T08:25:03.957Z",
+  "generatedAt": "2026-12-27T08:35:04.066Z",
   "members": [
     "assse4kaaa",
     "UnfiXabllE",
